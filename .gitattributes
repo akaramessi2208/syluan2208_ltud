@@ -1,0 +1,4 @@
+# Auto detect text files and normalize line endings
+* text=auto
+*.sln text eol=crlf
+*.cs text diff=csharp
